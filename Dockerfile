@@ -1,6 +1,6 @@
 # Gunakan base image Python yang ringan
 FROM python:3.9-slim
- 
+
 # Set folder kerja di dalam container
 WORKDIR /app
 
